@@ -1,0 +1,7 @@
+.idea/
+page1.png
+page2.png
+page3.png
+__pycache__/
+*.pyc
+output/
