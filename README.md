@@ -3,6 +3,7 @@
 Turns the Al Akhawayn BSCS course flowchart PDF into a queryable Neo4j graph. The pipeline has three stages: convert PDF pages to images, extract structured course data from those images using GPT-4.1 vision, then load everything into Neo4j.
 
 The end result is a graph with 80+ course nodes and 100+ relationships covering the full BSCS curriculum — prerequisites, specializations, minors, GenEd blocks, all of it.
+![Neo4j graph browser — 125 nodes](graph.png)
 
 ---
 
